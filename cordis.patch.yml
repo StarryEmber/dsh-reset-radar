@@ -1,0 +1,3 @@
+- insert:
+    - id: reset-radar
+      name: '@local/reset-radar'

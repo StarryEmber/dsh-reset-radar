@@ -1,0 +1,52 @@
+{
+  "name": "@local/reset-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shows AI coding plan quota-reset news from the AI Radar RSS feed in the session top bar.",
+  "type": "module",
+  "license": "MIT",
+  "author": "StarryEmber",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "quota",
+    "ai-radar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StarryEmber/dsh-reset-radar.git"
+  },
+  "homepage": "https://github.com/StarryEmber/dsh-reset-radar#readme",
+  "bugs": {
+    "url": "https://github.com/StarryEmber/dsh-reset-radar/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
